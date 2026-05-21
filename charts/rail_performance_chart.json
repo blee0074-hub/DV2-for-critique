@@ -1,0 +1,122 @@
+{
+  "$schema": "https://vega.github.io/schema/vega-lite/v5.json",
+  "title": {
+    "text": "Rail corridors: speed and volume",
+    "subtitle": "Illustrative rail performance structure for later Freight Data Hub replacement"
+  },
+  "width": 420,
+  "height": 340,
+  "data": {
+    "values": [
+      {
+        "route": "Hunter Valley",
+        "avg_speed": 48,
+        "train_count_index": 95,
+        "type": "Bulk export"
+      },
+      {
+        "route": "Melbourne\u2013Sydney",
+        "avg_speed": 62,
+        "train_count_index": 75,
+        "type": "Interstate"
+      },
+      {
+        "route": "Sydney\u2013Brisbane",
+        "avg_speed": 58,
+        "train_count_index": 65,
+        "type": "Interstate"
+      },
+      {
+        "route": "Adelaide\u2013Perth",
+        "avg_speed": 72,
+        "train_count_index": 58,
+        "type": "Long-distance"
+      },
+      {
+        "route": "Adelaide\u2013Darwin",
+        "avg_speed": 70,
+        "train_count_index": 35,
+        "type": "Long-distance"
+      },
+      {
+        "route": "Pilbara",
+        "avg_speed": 55,
+        "train_count_index": 90,
+        "type": "Heavy haul"
+      }
+    ]
+  },
+  "mark": {
+    "type": "circle",
+    "opacity": 0.8,
+    "stroke": "#111111",
+    "strokeWidth": 1,
+    "cursor": "pointer"
+  },
+  "encoding": {
+    "x": {
+      "field": "avg_speed",
+      "type": "quantitative",
+      "title": "Average speed index / km/h placeholder"
+    },
+    "y": {
+      "field": "train_count_index",
+      "type": "quantitative",
+      "title": "Train count index"
+    },
+    "size": {
+      "field": "train_count_index",
+      "type": "quantitative",
+      "legend": null,
+      "scale": {
+        "range": [
+          120,
+          1300
+        ]
+      }
+    },
+    "color": {
+      "field": "type",
+      "type": "nominal",
+      "title": "Route type"
+    },
+    "tooltip": [
+      {
+        "field": "route",
+        "title": "Route"
+      },
+      {
+        "field": "type",
+        "title": "Type"
+      },
+      {
+        "field": "avg_speed",
+        "title": "Average speed"
+      },
+      {
+        "field": "train_count_index",
+        "title": "Train count index"
+      }
+    ],
+    "opacity": {
+      "condition": {
+        "param": "railHover",
+        "value": 1
+      },
+      "value": 0.42
+    }
+  },
+  "params": [
+    {
+      "name": "railHover",
+      "select": {
+        "type": "point",
+        "fields": [
+          "corridor"
+        ],
+        "on": "pointerover",
+        "clear": "pointerout"
+      }
+    }
+  ]
+}

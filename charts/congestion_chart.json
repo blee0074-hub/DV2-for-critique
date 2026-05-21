@@ -1,0 +1,101 @@
+{
+  "$schema": "https://vega.github.io/schema/vega-lite/v5.json",
+  "title": {
+    "text": "Where route pressure can build",
+    "subtitle": "Illustrative pressure index for major freight corridors"
+  },
+  "width": 420,
+  "height": 340,
+  "data": {
+    "values": [
+      {
+        "corridor": "Melbourne\u2013Sydney",
+        "pressure": 88,
+        "type": "Consumer corridor"
+      },
+      {
+        "corridor": "Sydney\u2013Brisbane",
+        "pressure": 84,
+        "type": "Consumer corridor"
+      },
+      {
+        "corridor": "Melbourne\u2013Adelaide",
+        "pressure": 68,
+        "type": "Interstate corridor"
+      },
+      {
+        "corridor": "Brisbane\u2013Toowoomba",
+        "pressure": 76,
+        "type": "Regional gateway"
+      },
+      {
+        "corridor": "Hunter\u2013Newcastle",
+        "pressure": 72,
+        "type": "Bulk export"
+      },
+      {
+        "corridor": "Perth\u2013Kalgoorlie",
+        "pressure": 58,
+        "type": "Long-distance link"
+      }
+    ]
+  },
+  "mark": {
+    "type": "point",
+    "filled": true,
+    "size": 180,
+    "cursor": "pointer"
+  },
+  "encoding": {
+    "x": {
+      "field": "pressure",
+      "type": "quantitative",
+      "title": "Pressure index"
+    },
+    "y": {
+      "field": "corridor",
+      "type": "nominal",
+      "sort": "-x",
+      "title": null
+    },
+    "color": {
+      "field": "type",
+      "type": "nominal",
+      "title": "Corridor type"
+    },
+    "tooltip": [
+      {
+        "field": "corridor",
+        "title": "Corridor"
+      },
+      {
+        "field": "type",
+        "title": "Type"
+      },
+      {
+        "field": "pressure",
+        "title": "Pressure index"
+      }
+    ],
+    "opacity": {
+      "condition": {
+        "param": "pressureHover",
+        "value": 1
+      },
+      "value": 0.42
+    }
+  },
+  "params": [
+    {
+      "name": "pressureHover",
+      "select": {
+        "type": "point",
+        "fields": [
+          "corridor"
+        ],
+        "on": "pointerover",
+        "clear": "pointerout"
+      }
+    }
+  ]
+}

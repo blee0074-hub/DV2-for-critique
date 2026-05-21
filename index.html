@@ -1,0 +1,381 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <title>Australia’s Freight Backbone — Critique Draft</title>
+
+  <link rel="stylesheet" href="style.css" />
+
+  <!-- Vega-Lite libraries -->
+  <script src="https://cdn.jsdelivr.net/npm/vega@5"></script>
+  <script src="https://cdn.jsdelivr.net/npm/vega-lite@5"></script>
+  <script src="https://cdn.jsdelivr.net/npm/vega-embed@6"></script>
+</head>
+
+<body>
+  <div class="scroll-progress" id="scroll-progress"></div>
+
+  <div class="ambient-background">
+    <div class="freight-line freight-line-one"></div>
+    <div class="freight-line freight-line-two"></div>
+    <div class="freight-line freight-line-three"></div>
+    <div class="orb orb-one"></div>
+    <div class="orb orb-two"></div>
+  </div>
+
+  <nav class="mini-nav">
+    <a href="#overview">Overview</a>
+    <a href="#modes">Modes</a>
+    <a href="#network">Network</a>
+    <a href="#ports">Ports</a>
+    <a href="#pressure">Pressure</a>
+    <a href="#future">Future</a>
+  </nav>
+
+  <main>
+
+    <div class="critique-note" role="note">
+      <strong>Critique draft:</strong> visual styling has been reduced to foreground the visualisation idioms, chart design, layout and interaction for feedback.
+    </div>
+
+    <section class="hero reveal" id="overview">
+      <div class="hero-content">
+        <p class="eyebrow">FIT2179 Data Visualisation 2</p>
+        <h1>Australia’s Freight Backbone</h1>
+        <p class="subtitle">
+          Freight is invisible until it fails. This visualisation reveals how roads,
+          railways and ports quietly move goods across Australia.
+        </p>
+
+        <div class="hero-tags">
+          <span>Road</span>
+          <span>Rail</span>
+          <span>Ports</span>
+          <span>Supply chains</span>
+          <span>National corridors</span>
+        </div>
+      </div>
+
+      <div class="hero-panel">
+        <p class="panel-label">Core question</p>
+        <h3>What actually moves Australia?</h3>
+        <p>
+          This page follows the hidden freight system behind supermarket shelves,
+          parcels, construction materials, mining exports and everyday goods.
+        </p>
+      </div>
+    </section>
+
+    <section class="section-intro reveal">
+      <div class="section-heading">
+        <p class="section-kicker">The system</p>
+        <h2>The hidden network behind everyday goods</h2>
+        <p>
+          Every supermarket shelf, parcel delivery, construction site and export shipment
+          depends on a national freight network that most Australians rarely see.
+        </p>
+      </div>
+
+      <div class="kpi-grid">
+        <div class="kpi-card">
+          <span class="kpi-label">Rail freight task</span>
+          <strong>447</strong>
+          <span class="kpi-unit">billion tonne-km</span>
+        </div>
+
+        <div class="kpi-card">
+          <span class="kpi-label">Road freight task</span>
+          <strong>253</strong>
+          <span class="kpi-unit">billion tonne-km</span>
+        </div>
+
+        <div class="kpi-card">
+          <span class="kpi-label">Australian port calls</span>
+          <strong>32,142</strong>
+          <span class="kpi-unit">in 2024–25</span>
+        </div>
+
+        <div class="kpi-card">
+          <span class="kpi-label">Container throughput</span>
+          <strong>9.1</strong>
+          <span class="kpi-unit">million TEUs</span>
+        </div>
+      </div>
+
+      <div class="chart-card full-width flow-card">
+        <div class="chart-text">
+          <p class="chart-label">Flow idiom</p>
+          <h3>From port to shelf</h3>
+          <p>
+            Freight is not one journey. It is a chain of handoffs between ports,
+            corridors, terminals, warehouses and final delivery. Hover each stage to reveal
+            what that handoff contributes to the system.
+          </p>
+        </div>
+
+        <div class="freight-flow" aria-label="Freight chain from port to shelf">
+          <article class="flow-node gateway" tabindex="0">
+            <span class="flow-icon" aria-hidden="true">⚓</span>
+            <strong>Port</strong>
+            <small>Imports, exports and bulk cargo enter the system.</small>
+          </article>
+
+          <span class="flow-connector" aria-hidden="true"></span>
+
+          <article class="flow-node movement" tabindex="0">
+            <span class="flow-icon" aria-hidden="true">▰</span>
+            <strong>Road / rail corridor</strong>
+            <small>Long-distance freight moves between regions.</small>
+          </article>
+
+          <span class="flow-connector" aria-hidden="true"></span>
+
+          <article class="flow-node transfer" tabindex="0">
+            <span class="flow-icon" aria-hidden="true">⇄</span>
+            <strong>Intermodal terminal</strong>
+            <small>Freight transfers between rail, road and storage.</small>
+          </article>
+
+          <span class="flow-connector" aria-hidden="true"></span>
+
+          <article class="flow-node storage" tabindex="0">
+            <span class="flow-icon" aria-hidden="true">▤</span>
+            <strong>Warehouse</strong>
+            <small>Goods are sorted, stored and distributed.</small>
+          </article>
+
+          <span class="flow-connector" aria-hidden="true"></span>
+
+          <article class="flow-node delivery" tabindex="0">
+            <span class="flow-icon" aria-hidden="true">◉</span>
+            <strong>Store / customer</strong>
+            <small>Freight becomes the goods people actually see.</small>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="story-section reveal" id="modes">
+      <div class="section-heading">
+        <p class="section-kicker">Part 1</p>
+        <h2>Road is visible, rail is heavy</h2>
+        <p>
+          Trucks are easy to notice on highways, but rail carries enormous long-distance
+          freight across Australia. A tonne-kilometre means moving one tonne of freight
+          over one kilometre.
+        </p>
+        <div class="glossary-chips" aria-label="Freight glossary">
+          <span><strong>tkm</strong> tonne × distance</span>
+          <span><strong>TEU</strong> standard container unit</span>
+          <span><strong>intermodal</strong> transfer between modes</span>
+        </div>
+      </div>
+
+      <div class="chart-grid two">
+        <div class="chart-card">
+          <div class="chart-text">
+            <p class="chart-label">Horizontal bar chart</p>
+            <h3>Freight task by mode</h3>
+          </div>
+          <div id="mode-share" class="chart"></div>
+        </div>
+
+        <div class="chart-card">
+          <div class="chart-text">
+            <p class="chart-label">Donut chart</p>
+            <h3>Mode share</h3>
+          </div>
+          <div id="mode-donut" class="chart"></div>
+        </div>
+      </div>
+
+      <div class="chart-card full-width">
+        <div class="chart-text">
+          <p class="chart-label">Line chart</p>
+          <h3>Mode roles over time</h3>
+          <p>
+            The story is not only about one year. Over time, different modes play
+            different roles in long-distance freight movement.
+          </p>
+        </div>
+        <div id="freight-timeseries" class="chart"></div>
+      </div>
+    </section>
+
+    <section class="story-section reveal" id="network">
+      <div class="section-heading">
+        <p class="section-kicker">Part 2</p>
+        <h2>The national freight network</h2>
+        <p>
+          Australia’s freight backbone is shaped by long-distance road and rail corridors
+          connecting ports, airports, mines, farms, warehouses and capital cities.
+        </p>
+      </div>
+
+      <div class="chart-card full-width feature-card">
+        <div class="chart-text">
+          <p class="chart-label">Geographic line map</p>
+          <h3>Freight corridors across Australia</h3>
+          <p>
+            This first iteration uses approximate corridors for structure. Hover a major
+            freight node to reveal its role in the national network.
+          </p>
+        </div>
+        <div class="map-experience" aria-label="Interactive freight corridor map module">
+          <div class="map-experience__topbar">
+            <div class="map-legend" aria-label="Route legend">
+              <span class="map-legend__item"><span class="map-legend__line road-rail"></span>Road/Rail corridor</span>
+              <span class="map-legend__item"><span class="map-legend__line rail"></span>Rail spine</span>
+              <span class="map-legend__item"><span class="map-legend__line road"></span>Road access route</span>
+              <span class="map-legend__item"><span class="map-legend__node"></span>Freight node</span>
+            </div>
+            <button id="expand-route-map" class="map-expand-btn" type="button" aria-label="Expand the freight corridor map">
+              Expand map
+            </button>
+          </div>
+          <div class="map-workspace">
+            <div id="route-map" class="chart map-chart"></div>
+            <aside id="route-map-inspector" class="route-map-inspector" aria-live="polite">
+              <div class="route-map-inspector__eyebrow">Network inspector</div>
+              <h4>Hover a route or node</h4>
+              <p class="route-map-inspector__role">Freight role will appear here</p>
+              <p class="route-map-inspector__story">Move across the map to inspect how corridors, ports, rail links and inland nodes connect the national freight system.</p>
+              <div class="route-map-inspector__meta">
+                <span>Road</span><span>Rail</span><span>Ports</span>
+              </div>
+            </aside>
+          </div>
+        </div>
+      </div>
+
+      <div class="chart-grid two">
+        <div class="chart-card">
+          <div class="chart-text">
+            <p class="chart-label">Heatmap</p>
+            <h3>Corridor role matrix</h3>
+          </div>
+          <div id="route-importance" class="chart"></div>
+        </div>
+
+        <div class="chart-card">
+          <div class="chart-text">
+            <p class="chart-label">Stacked bar chart</p>
+            <h3>State freight roles</h3>
+          </div>
+          <div id="state-roles" class="chart"></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="story-section reveal" id="ports">
+      <div class="section-heading">
+        <p class="section-kicker">Part 3</p>
+        <h2>Ports are the gateways</h2>
+        <p>
+          Ports connect domestic freight corridors to international trade. Container ports
+          handle consumer goods, while bulk ports connect mining, agriculture and industry
+          to global markets.
+        </p>
+      </div>
+
+      <div class="chart-grid two">
+        <div class="chart-card">
+          <div class="chart-text">
+            <p class="chart-label">Proportional symbol map</p>
+            <h3>Major freight ports</h3>
+          </div>
+          <div id="port-map" class="chart"></div>
+        </div>
+
+        <div class="chart-card">
+          <div class="chart-text">
+            <p class="chart-label">Ranked bar chart</p>
+            <h3>Container port ranking</h3>
+          </div>
+          <div id="ports-ranking" class="chart"></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="story-section reveal" id="pressure">
+      <div class="section-heading">
+        <p class="section-kicker">Part 4</p>
+        <h2>Where the pressure builds</h2>
+        <p>
+          Freight networks are not only about distance. Reliability, congestion, corridor
+          capacity and mode choice shape how efficiently goods move.
+        </p>
+      </div>
+
+      <div class="chart-grid two">
+        <div class="chart-card">
+          <div class="chart-text">
+            <p class="chart-label">Dot plot</p>
+            <h3>Route pressure</h3>
+          </div>
+          <div id="congestion-chart" class="chart"></div>
+        </div>
+
+        <div class="chart-card">
+          <div class="chart-text">
+            <p class="chart-label">Bubble scatterplot</p>
+            <h3>Rail speed and volume</h3>
+          </div>
+          <div id="rail-performance-chart" class="chart"></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="story-section reveal" id="future">
+      <div class="section-heading">
+        <p class="section-kicker">Part 5</p>
+        <h2>The future load</h2>
+        <p>
+          Australia’s freight task is expected to keep growing. The challenge is not simply
+          moving more goods, but keeping the national network reliable as demand rises.
+        </p>
+      </div>
+
+      <div class="chart-grid two">
+        <div class="chart-card">
+          <div class="chart-text">
+            <p class="chart-label">Projection line chart</p>
+            <h3>Freight task to 2050</h3>
+          </div>
+          <div id="future-projection" class="chart"></div>
+        </div>
+
+        <div class="chart-card">
+          <div class="chart-text">
+            <p class="chart-label">Comparison bar chart</p>
+            <h3>Future pressure</h3>
+          </div>
+          <div id="future-pressure" class="chart"></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="closing-card reveal">
+      <p class="section-kicker">Closing insight</p>
+      <h2>Freight is a network problem.</h2>
+      <p>
+        The operators that move Australia do not just manage trucks, trains or ships.
+        They manage connections: corridors, ports, terminals, timing, reliability and
+        the pressure points between them.
+      </p>
+    </section>
+
+    <footer>
+      <p>
+        Created by Ben Le, 2026. Data sources include BITRE, National Freight Data Hub,
+        and the National Key Freight Routes dataset. AI assistance will be acknowledged
+        in the final submission.
+      </p>
+    </footer>
+  </main>
+
+  <script src="main.js"></script>
+</body>
+</html>

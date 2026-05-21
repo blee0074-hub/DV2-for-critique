@@ -1,0 +1,96 @@
+{
+  "$schema": "https://vega.github.io/schema/vega-lite/v5.json",
+  "title": {
+    "text": "Domestic freight task by mode, 2024\u201325",
+    "subtitle": "Measured in billion tonne-kilometres"
+  },
+  "width": 420,
+  "height": 330,
+  "data": {
+    "values": [
+      {
+        "mode": "Road",
+        "freight_task_billion_tkm": 253
+      },
+      {
+        "mode": "Rail",
+        "freight_task_billion_tkm": 447
+      },
+      {
+        "mode": "Coastal shipping",
+        "freight_task_billion_tkm": 110
+      },
+      {
+        "mode": "Air",
+        "freight_task_billion_tkm": 0.3
+      }
+    ]
+  },
+  "mark": {
+    "type": "bar",
+    "cornerRadiusEnd": 5,
+    "cursor": "pointer"
+  },
+  "encoding": {
+    "x": {
+      "field": "freight_task_billion_tkm",
+      "type": "quantitative",
+      "title": "Billion tonne-kilometres"
+    },
+    "y": {
+      "field": "mode",
+      "type": "nominal",
+      "sort": "-x",
+      "title": null
+    },
+    "color": {
+      "field": "mode",
+      "type": "nominal",
+      "legend": null,
+      "scale": {
+        "domain": [
+          "Road",
+          "Rail",
+          "Coastal shipping",
+          "Air"
+        ],
+        "range": [
+          "#ff7a1a",
+          "#274c77",
+          "#087e8b",
+          "#777777"
+        ]
+      }
+    },
+    "tooltip": [
+      {
+        "field": "mode",
+        "title": "Mode"
+      },
+      {
+        "field": "freight_task_billion_tkm",
+        "title": "Billion tonne-km"
+      }
+    ],
+    "opacity": {
+      "condition": {
+        "param": "modeHover",
+        "value": 1
+      },
+      "value": 0.42
+    }
+  },
+  "params": [
+    {
+      "name": "modeHover",
+      "select": {
+        "type": "point",
+        "fields": [
+          "mode"
+        ],
+        "on": "pointerover",
+        "clear": "pointerout"
+      }
+    }
+  ]
+}

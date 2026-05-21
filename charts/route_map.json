@@ -1,0 +1,1757 @@
+{
+  "$schema": "https://vega.github.io/schema/vega-lite/v5.json",
+  "width": 940,
+  "height": 660,
+  "background": null,
+  "projection": {
+    "type": "mercator",
+    "center": [
+      134.5,
+      -27.5
+    ],
+    "scale": 790
+  },
+  "layer": [
+    {
+      "data": {
+        "url": "https://cdn.jsdelivr.net/npm/vega-datasets@2/data/world-110m.json",
+        "format": {
+          "type": "topojson",
+          "feature": "countries"
+        }
+      },
+      "transform": [
+        {
+          "filter": "datum.id == 36"
+        }
+      ],
+      "mark": {
+        "type": "geoshape",
+        "fill": "#f1e7d8",
+        "stroke": "#8a8178",
+        "strokeWidth": 1.2
+      }
+    },
+    {
+      "data": {
+        "values": [
+          {
+            "corridor": "Melbourne\u2013Sydney",
+            "mode": "Road/Rail",
+            "lon": 144.96,
+            "lat": -37.81,
+            "order": 1,
+            "importance": "High"
+          },
+          {
+            "corridor": "Melbourne\u2013Sydney",
+            "mode": "Road/Rail",
+            "lon": 146.92,
+            "lat": -36.07,
+            "order": 2,
+            "importance": "High"
+          },
+          {
+            "corridor": "Melbourne\u2013Sydney",
+            "mode": "Road/Rail",
+            "lon": 148.99,
+            "lat": -35.28,
+            "order": 3,
+            "importance": "High"
+          },
+          {
+            "corridor": "Melbourne\u2013Sydney",
+            "mode": "Road/Rail",
+            "lon": 151.21,
+            "lat": -33.87,
+            "order": 4,
+            "importance": "High"
+          },
+          {
+            "corridor": "Sydney\u2013Brisbane",
+            "mode": "Road/Rail",
+            "lon": 151.21,
+            "lat": -33.87,
+            "order": 1,
+            "importance": "High"
+          },
+          {
+            "corridor": "Sydney\u2013Brisbane",
+            "mode": "Road/Rail",
+            "lon": 152.92,
+            "lat": -31.43,
+            "order": 2,
+            "importance": "High"
+          },
+          {
+            "corridor": "Sydney\u2013Brisbane",
+            "mode": "Road/Rail",
+            "lon": 153.12,
+            "lat": -29.69,
+            "order": 3,
+            "importance": "High"
+          },
+          {
+            "corridor": "Sydney\u2013Brisbane",
+            "mode": "Road/Rail",
+            "lon": 153.02,
+            "lat": -27.47,
+            "order": 4,
+            "importance": "High"
+          },
+          {
+            "corridor": "Melbourne\u2013Adelaide",
+            "mode": "Road/Rail",
+            "lon": 144.96,
+            "lat": -37.81,
+            "order": 1,
+            "importance": "High"
+          },
+          {
+            "corridor": "Melbourne\u2013Adelaide",
+            "mode": "Road/Rail",
+            "lon": 142.93,
+            "lat": -37.28,
+            "order": 2,
+            "importance": "High"
+          },
+          {
+            "corridor": "Melbourne\u2013Adelaide",
+            "mode": "Road/Rail",
+            "lon": 140.77,
+            "lat": -36.31,
+            "order": 3,
+            "importance": "High"
+          },
+          {
+            "corridor": "Melbourne\u2013Adelaide",
+            "mode": "Road/Rail",
+            "lon": 138.6,
+            "lat": -34.93,
+            "order": 4,
+            "importance": "High"
+          },
+          {
+            "corridor": "Adelaide\u2013Perth",
+            "mode": "Rail",
+            "lon": 138.6,
+            "lat": -34.93,
+            "order": 1,
+            "importance": "High"
+          },
+          {
+            "corridor": "Adelaide\u2013Perth",
+            "mode": "Rail",
+            "lon": 137.77,
+            "lat": -32.49,
+            "order": 2,
+            "importance": "High"
+          },
+          {
+            "corridor": "Adelaide\u2013Perth",
+            "mode": "Rail",
+            "lon": 131,
+            "lat": -31.6,
+            "order": 3,
+            "importance": "High"
+          },
+          {
+            "corridor": "Adelaide\u2013Perth",
+            "mode": "Rail",
+            "lon": 125.4,
+            "lat": -31.1,
+            "order": 4,
+            "importance": "High"
+          },
+          {
+            "corridor": "Adelaide\u2013Perth",
+            "mode": "Rail",
+            "lon": 121.47,
+            "lat": -30.75,
+            "order": 5,
+            "importance": "High"
+          },
+          {
+            "corridor": "Adelaide\u2013Perth",
+            "mode": "Rail",
+            "lon": 115.86,
+            "lat": -31.95,
+            "order": 6,
+            "importance": "High"
+          },
+          {
+            "corridor": "Adelaide\u2013Darwin",
+            "mode": "Rail",
+            "lon": 138.6,
+            "lat": -34.93,
+            "order": 1,
+            "importance": "High"
+          },
+          {
+            "corridor": "Adelaide\u2013Darwin",
+            "mode": "Rail",
+            "lon": 137.77,
+            "lat": -32.49,
+            "order": 2,
+            "importance": "High"
+          },
+          {
+            "corridor": "Adelaide\u2013Darwin",
+            "mode": "Rail",
+            "lon": 133.88,
+            "lat": -23.7,
+            "order": 3,
+            "importance": "High"
+          },
+          {
+            "corridor": "Adelaide\u2013Darwin",
+            "mode": "Rail",
+            "lon": 133.2,
+            "lat": -19.65,
+            "order": 4,
+            "importance": "High"
+          },
+          {
+            "corridor": "Adelaide\u2013Darwin",
+            "mode": "Rail",
+            "lon": 132.27,
+            "lat": -14.47,
+            "order": 5,
+            "importance": "High"
+          },
+          {
+            "corridor": "Adelaide\u2013Darwin",
+            "mode": "Rail",
+            "lon": 130.84,
+            "lat": -12.46,
+            "order": 6,
+            "importance": "High"
+          },
+          {
+            "corridor": "Brisbane\u2013Cairns",
+            "mode": "Road/Rail",
+            "lon": 153.02,
+            "lat": -27.47,
+            "order": 1,
+            "importance": "Medium"
+          },
+          {
+            "corridor": "Brisbane\u2013Cairns",
+            "mode": "Road/Rail",
+            "lon": 152.35,
+            "lat": -24.87,
+            "order": 2,
+            "importance": "Medium"
+          },
+          {
+            "corridor": "Brisbane\u2013Cairns",
+            "mode": "Road/Rail",
+            "lon": 151.25,
+            "lat": -23.84,
+            "order": 3,
+            "importance": "Medium"
+          },
+          {
+            "corridor": "Brisbane\u2013Cairns",
+            "mode": "Road/Rail",
+            "lon": 149.18,
+            "lat": -21.14,
+            "order": 4,
+            "importance": "Medium"
+          },
+          {
+            "corridor": "Brisbane\u2013Cairns",
+            "mode": "Road/Rail",
+            "lon": 146.82,
+            "lat": -19.26,
+            "order": 5,
+            "importance": "Medium"
+          },
+          {
+            "corridor": "Brisbane\u2013Cairns",
+            "mode": "Road/Rail",
+            "lon": 145.77,
+            "lat": -16.92,
+            "order": 6,
+            "importance": "Medium"
+          },
+          {
+            "corridor": "Hunter Valley\u2013Newcastle",
+            "mode": "Rail",
+            "lon": 150.89,
+            "lat": -32.26,
+            "order": 1,
+            "importance": "High"
+          },
+          {
+            "corridor": "Hunter Valley\u2013Newcastle",
+            "mode": "Rail",
+            "lon": 151.08,
+            "lat": -32.57,
+            "order": 2,
+            "importance": "High"
+          },
+          {
+            "corridor": "Hunter Valley\u2013Newcastle",
+            "mode": "Rail",
+            "lon": 151.78,
+            "lat": -32.92,
+            "order": 3,
+            "importance": "High"
+          },
+          {
+            "corridor": "Pilbara heavy-haul",
+            "mode": "Rail",
+            "lon": 118.57,
+            "lat": -20.31,
+            "order": 1,
+            "importance": "High"
+          },
+          {
+            "corridor": "Pilbara heavy-haul",
+            "mode": "Rail",
+            "lon": 119.52,
+            "lat": -21.35,
+            "order": 2,
+            "importance": "High"
+          },
+          {
+            "corridor": "Pilbara heavy-haul",
+            "mode": "Rail",
+            "lon": 119.7,
+            "lat": -22.8,
+            "order": 3,
+            "importance": "High"
+          },
+          {
+            "corridor": "Perth\u2013Kalgoorlie",
+            "mode": "Road/Rail",
+            "lon": 115.86,
+            "lat": -31.95,
+            "order": 1,
+            "importance": "Medium"
+          },
+          {
+            "corridor": "Perth\u2013Kalgoorlie",
+            "mode": "Road/Rail",
+            "lon": 118,
+            "lat": -31.65,
+            "order": 2,
+            "importance": "Medium"
+          },
+          {
+            "corridor": "Perth\u2013Kalgoorlie",
+            "mode": "Road/Rail",
+            "lon": 121.47,
+            "lat": -30.75,
+            "order": 3,
+            "importance": "Medium"
+          },
+          {
+            "corridor": "Brisbane\u2013Mount Isa inland route",
+            "mode": "Road",
+            "lon": 153.02,
+            "lat": -27.47,
+            "order": 1,
+            "importance": "High"
+          },
+          {
+            "corridor": "Brisbane\u2013Mount Isa inland route",
+            "mode": "Road",
+            "lon": 151.95,
+            "lat": -27.56,
+            "order": 2,
+            "importance": "High"
+          },
+          {
+            "corridor": "Brisbane\u2013Mount Isa inland route",
+            "mode": "Road",
+            "lon": 148.79,
+            "lat": -26.57,
+            "order": 3,
+            "importance": "High"
+          },
+          {
+            "corridor": "Brisbane\u2013Mount Isa inland route",
+            "mode": "Road",
+            "lon": 144.25,
+            "lat": -23.44,
+            "order": 4,
+            "importance": "High"
+          },
+          {
+            "corridor": "Brisbane\u2013Mount Isa inland route",
+            "mode": "Road",
+            "lon": 139.49,
+            "lat": -20.73,
+            "order": 5,
+            "importance": "High"
+          },
+          {
+            "corridor": "Adelaide\u2013Broken Hill\u2013Sydney",
+            "mode": "Road/Rail",
+            "lon": 138.6,
+            "lat": -34.93,
+            "order": 1,
+            "importance": "High"
+          },
+          {
+            "corridor": "Adelaide\u2013Broken Hill\u2013Sydney",
+            "mode": "Road/Rail",
+            "lon": 137.77,
+            "lat": -32.49,
+            "order": 2,
+            "importance": "High"
+          },
+          {
+            "corridor": "Adelaide\u2013Broken Hill\u2013Sydney",
+            "mode": "Road/Rail",
+            "lon": 141.45,
+            "lat": -31.95,
+            "order": 3,
+            "importance": "High"
+          },
+          {
+            "corridor": "Adelaide\u2013Broken Hill\u2013Sydney",
+            "mode": "Road/Rail",
+            "lon": 148.6,
+            "lat": -32.25,
+            "order": 4,
+            "importance": "High"
+          },
+          {
+            "corridor": "Adelaide\u2013Broken Hill\u2013Sydney",
+            "mode": "Road/Rail",
+            "lon": 151.21,
+            "lat": -33.87,
+            "order": 5,
+            "importance": "High"
+          },
+          {
+            "corridor": "Melbourne\u2013Geelong\u2013Portland",
+            "mode": "Road/Rail",
+            "lon": 144.96,
+            "lat": -37.81,
+            "order": 1,
+            "importance": "High"
+          },
+          {
+            "corridor": "Melbourne\u2013Geelong\u2013Portland",
+            "mode": "Road/Rail",
+            "lon": 144.36,
+            "lat": -38.15,
+            "order": 2,
+            "importance": "High"
+          },
+          {
+            "corridor": "Melbourne\u2013Geelong\u2013Portland",
+            "mode": "Road/Rail",
+            "lon": 142.48,
+            "lat": -38.38,
+            "order": 3,
+            "importance": "High"
+          },
+          {
+            "corridor": "Melbourne\u2013Geelong\u2013Portland",
+            "mode": "Road/Rail",
+            "lon": 141.61,
+            "lat": -38.35,
+            "order": 4,
+            "importance": "High"
+          },
+          {
+            "corridor": "Perth\u2013Bunbury\u2013Albany",
+            "mode": "Road",
+            "lon": 115.86,
+            "lat": -31.95,
+            "order": 1,
+            "importance": "High"
+          },
+          {
+            "corridor": "Perth\u2013Bunbury\u2013Albany",
+            "mode": "Road",
+            "lon": 115.64,
+            "lat": -33.33,
+            "order": 2,
+            "importance": "High"
+          },
+          {
+            "corridor": "Perth\u2013Bunbury\u2013Albany",
+            "mode": "Road",
+            "lon": 116.0,
+            "lat": -34.3,
+            "order": 3,
+            "importance": "High"
+          },
+          {
+            "corridor": "Perth\u2013Bunbury\u2013Albany",
+            "mode": "Road",
+            "lon": 117.88,
+            "lat": -35.02,
+            "order": 4,
+            "importance": "High"
+          },
+          {
+            "corridor": "Tasmanian freight spine",
+            "mode": "Road/Rail",
+            "lon": 147.33,
+            "lat": -42.88,
+            "order": 1,
+            "importance": "Medium"
+          },
+          {
+            "corridor": "Tasmanian freight spine",
+            "mode": "Road/Rail",
+            "lon": 147.14,
+            "lat": -41.43,
+            "order": 2,
+            "importance": "Medium"
+          },
+          {
+            "corridor": "Tasmanian freight spine",
+            "mode": "Road/Rail",
+            "lon": 146.35,
+            "lat": -41.18,
+            "order": 3,
+            "importance": "Medium"
+          },
+          {
+            "corridor": "Tasmanian freight spine",
+            "mode": "Road/Rail",
+            "lon": 146.35,
+            "lat": -41.05,
+            "order": 4,
+            "importance": "Medium"
+          },
+          {
+            "corridor": "Townsville\u2013Mount Isa minerals route",
+            "mode": "Rail",
+            "lon": 146.82,
+            "lat": -19.26,
+            "order": 1,
+            "importance": "High"
+          },
+          {
+            "corridor": "Townsville\u2013Mount Isa minerals route",
+            "mode": "Rail",
+            "lon": 144.25,
+            "lat": -20.73,
+            "order": 2,
+            "importance": "High"
+          },
+          {
+            "corridor": "Townsville\u2013Mount Isa minerals route",
+            "mode": "Rail",
+            "lon": 141.07,
+            "lat": -20.72,
+            "order": 3,
+            "importance": "High"
+          },
+          {
+            "corridor": "Townsville\u2013Mount Isa minerals route",
+            "mode": "Rail",
+            "lon": 139.49,
+            "lat": -20.73,
+            "order": 4,
+            "importance": "High"
+          },
+          {
+            "corridor": "Perth\u2013Geraldton regional route",
+            "mode": "Road",
+            "lon": 115.86,
+            "lat": -31.95,
+            "order": 1,
+            "importance": "Medium"
+          },
+          {
+            "corridor": "Perth\u2013Geraldton regional route",
+            "mode": "Road",
+            "lon": 115.04,
+            "lat": -30.64,
+            "order": 2,
+            "importance": "Medium"
+          },
+          {
+            "corridor": "Perth\u2013Geraldton regional route",
+            "mode": "Road",
+            "lon": 114.61,
+            "lat": -28.77,
+            "order": 3,
+            "importance": "Medium"
+          },
+          {
+            "corridor": "Darwin\u2013Katherine access route",
+            "mode": "Road/Rail",
+            "lon": 130.84,
+            "lat": -12.46,
+            "order": 1,
+            "importance": "High"
+          },
+          {
+            "corridor": "Darwin\u2013Katherine access route",
+            "mode": "Road/Rail",
+            "lon": 132.27,
+            "lat": -14.47,
+            "order": 2,
+            "importance": "High"
+          },
+          {
+            "corridor": "Perth\u2013Geraldton\u2013Port Hedland coastal supply route",
+            "mode": "Road",
+            "lon": 115.86,
+            "lat": -31.95,
+            "order": 1,
+            "importance": "Medium"
+          },
+          {
+            "corridor": "Perth\u2013Geraldton\u2013Port Hedland coastal supply route",
+            "mode": "Road",
+            "lon": 115.04,
+            "lat": -30.64,
+            "order": 2,
+            "importance": "Medium"
+          },
+          {
+            "corridor": "Perth\u2013Geraldton\u2013Port Hedland coastal supply route",
+            "mode": "Road",
+            "lon": 114.61,
+            "lat": -28.77,
+            "order": 3,
+            "importance": "Medium"
+          },
+          {
+            "corridor": "Perth\u2013Geraldton\u2013Port Hedland coastal supply route",
+            "mode": "Road",
+            "lon": 116.85,
+            "lat": -24.88,
+            "order": 4,
+            "importance": "Medium"
+          },
+          {
+            "corridor": "Perth\u2013Geraldton\u2013Port Hedland coastal supply route",
+            "mode": "Road",
+            "lon": 118.57,
+            "lat": -20.31,
+            "order": 5,
+            "importance": "Medium"
+          },
+          {
+            "corridor": "Sydney\u2013Newcastle coastal freight link",
+            "mode": "Road/Rail",
+            "lon": 151.21,
+            "lat": -33.87,
+            "order": 1,
+            "importance": "High"
+          },
+          {
+            "corridor": "Sydney\u2013Newcastle coastal freight link",
+            "mode": "Road/Rail",
+            "lon": 151.5,
+            "lat": -33.45,
+            "order": 2,
+            "importance": "High"
+          },
+          {
+            "corridor": "Sydney\u2013Newcastle coastal freight link",
+            "mode": "Road/Rail",
+            "lon": 151.78,
+            "lat": -32.92,
+            "order": 3,
+            "importance": "High"
+          },
+          {
+            "corridor": "Brisbane\u2013Toowoomba inland gateway",
+            "mode": "Road",
+            "lon": 153.02,
+            "lat": -27.47,
+            "order": 1,
+            "importance": "High"
+          },
+          {
+            "corridor": "Brisbane\u2013Toowoomba inland gateway",
+            "mode": "Road",
+            "lon": 152.45,
+            "lat": -27.55,
+            "order": 2,
+            "importance": "High"
+          },
+          {
+            "corridor": "Brisbane\u2013Toowoomba inland gateway",
+            "mode": "Road",
+            "lon": 151.95,
+            "lat": -27.56,
+            "order": 3,
+            "importance": "High"
+          }
+        ]
+      },
+      "mark": {
+        "type": "line",
+        "strokeWidth": 5,
+        "cursor": "pointer"
+      },
+      "encoding": {
+        "longitude": {
+          "field": "lon",
+          "type": "quantitative"
+        },
+        "latitude": {
+          "field": "lat",
+          "type": "quantitative"
+        },
+        "detail": {
+          "field": "corridor"
+        },
+        "order": {
+          "field": "order",
+          "type": "ordinal"
+        },
+        "color": {
+          "field": "mode",
+          "type": "nominal",
+          "scale": {
+            "domain": [
+              "Road/Rail",
+              "Rail",
+              "Road"
+            ],
+            "range": [
+              "#ff7a1a",
+              "#274c77",
+              "#0d7f86"
+            ]
+          },
+          "legend": null
+        },
+        "opacity": {
+          "value": 0.16
+        }
+      }
+    },
+    {
+      "data": {
+        "values": [
+          {
+            "corridor": "Melbourne\u2013Sydney",
+            "mode": "Road/Rail",
+            "lon": 144.96,
+            "lat": -37.81,
+            "order": 1,
+            "importance": "High"
+          },
+          {
+            "corridor": "Melbourne\u2013Sydney",
+            "mode": "Road/Rail",
+            "lon": 146.92,
+            "lat": -36.07,
+            "order": 2,
+            "importance": "High"
+          },
+          {
+            "corridor": "Melbourne\u2013Sydney",
+            "mode": "Road/Rail",
+            "lon": 148.99,
+            "lat": -35.28,
+            "order": 3,
+            "importance": "High"
+          },
+          {
+            "corridor": "Melbourne\u2013Sydney",
+            "mode": "Road/Rail",
+            "lon": 151.21,
+            "lat": -33.87,
+            "order": 4,
+            "importance": "High"
+          },
+          {
+            "corridor": "Sydney\u2013Brisbane",
+            "mode": "Road/Rail",
+            "lon": 151.21,
+            "lat": -33.87,
+            "order": 1,
+            "importance": "High"
+          },
+          {
+            "corridor": "Sydney\u2013Brisbane",
+            "mode": "Road/Rail",
+            "lon": 152.92,
+            "lat": -31.43,
+            "order": 2,
+            "importance": "High"
+          },
+          {
+            "corridor": "Sydney\u2013Brisbane",
+            "mode": "Road/Rail",
+            "lon": 153.12,
+            "lat": -29.69,
+            "order": 3,
+            "importance": "High"
+          },
+          {
+            "corridor": "Sydney\u2013Brisbane",
+            "mode": "Road/Rail",
+            "lon": 153.02,
+            "lat": -27.47,
+            "order": 4,
+            "importance": "High"
+          },
+          {
+            "corridor": "Melbourne\u2013Adelaide",
+            "mode": "Road/Rail",
+            "lon": 144.96,
+            "lat": -37.81,
+            "order": 1,
+            "importance": "High"
+          },
+          {
+            "corridor": "Melbourne\u2013Adelaide",
+            "mode": "Road/Rail",
+            "lon": 142.93,
+            "lat": -37.28,
+            "order": 2,
+            "importance": "High"
+          },
+          {
+            "corridor": "Melbourne\u2013Adelaide",
+            "mode": "Road/Rail",
+            "lon": 140.77,
+            "lat": -36.31,
+            "order": 3,
+            "importance": "High"
+          },
+          {
+            "corridor": "Melbourne\u2013Adelaide",
+            "mode": "Road/Rail",
+            "lon": 138.6,
+            "lat": -34.93,
+            "order": 4,
+            "importance": "High"
+          },
+          {
+            "corridor": "Adelaide\u2013Perth",
+            "mode": "Rail",
+            "lon": 138.6,
+            "lat": -34.93,
+            "order": 1,
+            "importance": "High"
+          },
+          {
+            "corridor": "Adelaide\u2013Perth",
+            "mode": "Rail",
+            "lon": 137.77,
+            "lat": -32.49,
+            "order": 2,
+            "importance": "High"
+          },
+          {
+            "corridor": "Adelaide\u2013Perth",
+            "mode": "Rail",
+            "lon": 131,
+            "lat": -31.6,
+            "order": 3,
+            "importance": "High"
+          },
+          {
+            "corridor": "Adelaide\u2013Perth",
+            "mode": "Rail",
+            "lon": 125.4,
+            "lat": -31.1,
+            "order": 4,
+            "importance": "High"
+          },
+          {
+            "corridor": "Adelaide\u2013Perth",
+            "mode": "Rail",
+            "lon": 121.47,
+            "lat": -30.75,
+            "order": 5,
+            "importance": "High"
+          },
+          {
+            "corridor": "Adelaide\u2013Perth",
+            "mode": "Rail",
+            "lon": 115.86,
+            "lat": -31.95,
+            "order": 6,
+            "importance": "High"
+          },
+          {
+            "corridor": "Adelaide\u2013Darwin",
+            "mode": "Rail",
+            "lon": 138.6,
+            "lat": -34.93,
+            "order": 1,
+            "importance": "High"
+          },
+          {
+            "corridor": "Adelaide\u2013Darwin",
+            "mode": "Rail",
+            "lon": 137.77,
+            "lat": -32.49,
+            "order": 2,
+            "importance": "High"
+          },
+          {
+            "corridor": "Adelaide\u2013Darwin",
+            "mode": "Rail",
+            "lon": 133.88,
+            "lat": -23.7,
+            "order": 3,
+            "importance": "High"
+          },
+          {
+            "corridor": "Adelaide\u2013Darwin",
+            "mode": "Rail",
+            "lon": 133.2,
+            "lat": -19.65,
+            "order": 4,
+            "importance": "High"
+          },
+          {
+            "corridor": "Adelaide\u2013Darwin",
+            "mode": "Rail",
+            "lon": 132.27,
+            "lat": -14.47,
+            "order": 5,
+            "importance": "High"
+          },
+          {
+            "corridor": "Adelaide\u2013Darwin",
+            "mode": "Rail",
+            "lon": 130.84,
+            "lat": -12.46,
+            "order": 6,
+            "importance": "High"
+          },
+          {
+            "corridor": "Brisbane\u2013Cairns",
+            "mode": "Road/Rail",
+            "lon": 153.02,
+            "lat": -27.47,
+            "order": 1,
+            "importance": "Medium"
+          },
+          {
+            "corridor": "Brisbane\u2013Cairns",
+            "mode": "Road/Rail",
+            "lon": 152.35,
+            "lat": -24.87,
+            "order": 2,
+            "importance": "Medium"
+          },
+          {
+            "corridor": "Brisbane\u2013Cairns",
+            "mode": "Road/Rail",
+            "lon": 151.25,
+            "lat": -23.84,
+            "order": 3,
+            "importance": "Medium"
+          },
+          {
+            "corridor": "Brisbane\u2013Cairns",
+            "mode": "Road/Rail",
+            "lon": 149.18,
+            "lat": -21.14,
+            "order": 4,
+            "importance": "Medium"
+          },
+          {
+            "corridor": "Brisbane\u2013Cairns",
+            "mode": "Road/Rail",
+            "lon": 146.82,
+            "lat": -19.26,
+            "order": 5,
+            "importance": "Medium"
+          },
+          {
+            "corridor": "Brisbane\u2013Cairns",
+            "mode": "Road/Rail",
+            "lon": 145.77,
+            "lat": -16.92,
+            "order": 6,
+            "importance": "Medium"
+          },
+          {
+            "corridor": "Hunter Valley\u2013Newcastle",
+            "mode": "Rail",
+            "lon": 150.89,
+            "lat": -32.26,
+            "order": 1,
+            "importance": "High"
+          },
+          {
+            "corridor": "Hunter Valley\u2013Newcastle",
+            "mode": "Rail",
+            "lon": 151.08,
+            "lat": -32.57,
+            "order": 2,
+            "importance": "High"
+          },
+          {
+            "corridor": "Hunter Valley\u2013Newcastle",
+            "mode": "Rail",
+            "lon": 151.78,
+            "lat": -32.92,
+            "order": 3,
+            "importance": "High"
+          },
+          {
+            "corridor": "Pilbara heavy-haul",
+            "mode": "Rail",
+            "lon": 118.57,
+            "lat": -20.31,
+            "order": 1,
+            "importance": "High"
+          },
+          {
+            "corridor": "Pilbara heavy-haul",
+            "mode": "Rail",
+            "lon": 119.52,
+            "lat": -21.35,
+            "order": 2,
+            "importance": "High"
+          },
+          {
+            "corridor": "Pilbara heavy-haul",
+            "mode": "Rail",
+            "lon": 119.7,
+            "lat": -22.8,
+            "order": 3,
+            "importance": "High"
+          },
+          {
+            "corridor": "Perth\u2013Kalgoorlie",
+            "mode": "Road/Rail",
+            "lon": 115.86,
+            "lat": -31.95,
+            "order": 1,
+            "importance": "Medium"
+          },
+          {
+            "corridor": "Perth\u2013Kalgoorlie",
+            "mode": "Road/Rail",
+            "lon": 118,
+            "lat": -31.65,
+            "order": 2,
+            "importance": "Medium"
+          },
+          {
+            "corridor": "Perth\u2013Kalgoorlie",
+            "mode": "Road/Rail",
+            "lon": 121.47,
+            "lat": -30.75,
+            "order": 3,
+            "importance": "Medium"
+          },
+          {
+            "corridor": "Brisbane\u2013Mount Isa inland route",
+            "mode": "Road",
+            "lon": 153.02,
+            "lat": -27.47,
+            "order": 1,
+            "importance": "High"
+          },
+          {
+            "corridor": "Brisbane\u2013Mount Isa inland route",
+            "mode": "Road",
+            "lon": 151.95,
+            "lat": -27.56,
+            "order": 2,
+            "importance": "High"
+          },
+          {
+            "corridor": "Brisbane\u2013Mount Isa inland route",
+            "mode": "Road",
+            "lon": 148.79,
+            "lat": -26.57,
+            "order": 3,
+            "importance": "High"
+          },
+          {
+            "corridor": "Brisbane\u2013Mount Isa inland route",
+            "mode": "Road",
+            "lon": 144.25,
+            "lat": -23.44,
+            "order": 4,
+            "importance": "High"
+          },
+          {
+            "corridor": "Brisbane\u2013Mount Isa inland route",
+            "mode": "Road",
+            "lon": 139.49,
+            "lat": -20.73,
+            "order": 5,
+            "importance": "High"
+          },
+          {
+            "corridor": "Adelaide\u2013Broken Hill\u2013Sydney",
+            "mode": "Road/Rail",
+            "lon": 138.6,
+            "lat": -34.93,
+            "order": 1,
+            "importance": "High"
+          },
+          {
+            "corridor": "Adelaide\u2013Broken Hill\u2013Sydney",
+            "mode": "Road/Rail",
+            "lon": 137.77,
+            "lat": -32.49,
+            "order": 2,
+            "importance": "High"
+          },
+          {
+            "corridor": "Adelaide\u2013Broken Hill\u2013Sydney",
+            "mode": "Road/Rail",
+            "lon": 141.45,
+            "lat": -31.95,
+            "order": 3,
+            "importance": "High"
+          },
+          {
+            "corridor": "Adelaide\u2013Broken Hill\u2013Sydney",
+            "mode": "Road/Rail",
+            "lon": 148.6,
+            "lat": -32.25,
+            "order": 4,
+            "importance": "High"
+          },
+          {
+            "corridor": "Adelaide\u2013Broken Hill\u2013Sydney",
+            "mode": "Road/Rail",
+            "lon": 151.21,
+            "lat": -33.87,
+            "order": 5,
+            "importance": "High"
+          },
+          {
+            "corridor": "Melbourne\u2013Geelong\u2013Portland",
+            "mode": "Road/Rail",
+            "lon": 144.96,
+            "lat": -37.81,
+            "order": 1,
+            "importance": "High"
+          },
+          {
+            "corridor": "Melbourne\u2013Geelong\u2013Portland",
+            "mode": "Road/Rail",
+            "lon": 144.36,
+            "lat": -38.15,
+            "order": 2,
+            "importance": "High"
+          },
+          {
+            "corridor": "Melbourne\u2013Geelong\u2013Portland",
+            "mode": "Road/Rail",
+            "lon": 142.48,
+            "lat": -38.38,
+            "order": 3,
+            "importance": "High"
+          },
+          {
+            "corridor": "Melbourne\u2013Geelong\u2013Portland",
+            "mode": "Road/Rail",
+            "lon": 141.61,
+            "lat": -38.35,
+            "order": 4,
+            "importance": "High"
+          },
+          {
+            "corridor": "Perth\u2013Bunbury\u2013Albany",
+            "mode": "Road",
+            "lon": 115.86,
+            "lat": -31.95,
+            "order": 1,
+            "importance": "High"
+          },
+          {
+            "corridor": "Perth\u2013Bunbury\u2013Albany",
+            "mode": "Road",
+            "lon": 115.64,
+            "lat": -33.33,
+            "order": 2,
+            "importance": "High"
+          },
+          {
+            "corridor": "Perth\u2013Bunbury\u2013Albany",
+            "mode": "Road",
+            "lon": 116.0,
+            "lat": -34.3,
+            "order": 3,
+            "importance": "High"
+          },
+          {
+            "corridor": "Perth\u2013Bunbury\u2013Albany",
+            "mode": "Road",
+            "lon": 117.88,
+            "lat": -35.02,
+            "order": 4,
+            "importance": "High"
+          },
+          {
+            "corridor": "Tasmanian freight spine",
+            "mode": "Road/Rail",
+            "lon": 147.33,
+            "lat": -42.88,
+            "order": 1,
+            "importance": "Medium"
+          },
+          {
+            "corridor": "Tasmanian freight spine",
+            "mode": "Road/Rail",
+            "lon": 147.14,
+            "lat": -41.43,
+            "order": 2,
+            "importance": "Medium"
+          },
+          {
+            "corridor": "Tasmanian freight spine",
+            "mode": "Road/Rail",
+            "lon": 146.35,
+            "lat": -41.18,
+            "order": 3,
+            "importance": "Medium"
+          },
+          {
+            "corridor": "Tasmanian freight spine",
+            "mode": "Road/Rail",
+            "lon": 146.35,
+            "lat": -41.05,
+            "order": 4,
+            "importance": "Medium"
+          },
+          {
+            "corridor": "Townsville\u2013Mount Isa minerals route",
+            "mode": "Rail",
+            "lon": 146.82,
+            "lat": -19.26,
+            "order": 1,
+            "importance": "High"
+          },
+          {
+            "corridor": "Townsville\u2013Mount Isa minerals route",
+            "mode": "Rail",
+            "lon": 144.25,
+            "lat": -20.73,
+            "order": 2,
+            "importance": "High"
+          },
+          {
+            "corridor": "Townsville\u2013Mount Isa minerals route",
+            "mode": "Rail",
+            "lon": 141.07,
+            "lat": -20.72,
+            "order": 3,
+            "importance": "High"
+          },
+          {
+            "corridor": "Townsville\u2013Mount Isa minerals route",
+            "mode": "Rail",
+            "lon": 139.49,
+            "lat": -20.73,
+            "order": 4,
+            "importance": "High"
+          },
+          {
+            "corridor": "Perth\u2013Geraldton regional route",
+            "mode": "Road",
+            "lon": 115.86,
+            "lat": -31.95,
+            "order": 1,
+            "importance": "Medium"
+          },
+          {
+            "corridor": "Perth\u2013Geraldton regional route",
+            "mode": "Road",
+            "lon": 115.04,
+            "lat": -30.64,
+            "order": 2,
+            "importance": "Medium"
+          },
+          {
+            "corridor": "Perth\u2013Geraldton regional route",
+            "mode": "Road",
+            "lon": 114.61,
+            "lat": -28.77,
+            "order": 3,
+            "importance": "Medium"
+          },
+          {
+            "corridor": "Darwin\u2013Katherine access route",
+            "mode": "Road/Rail",
+            "lon": 130.84,
+            "lat": -12.46,
+            "order": 1,
+            "importance": "High"
+          },
+          {
+            "corridor": "Darwin\u2013Katherine access route",
+            "mode": "Road/Rail",
+            "lon": 132.27,
+            "lat": -14.47,
+            "order": 2,
+            "importance": "High"
+          },
+          {
+            "corridor": "Perth\u2013Geraldton\u2013Port Hedland coastal supply route",
+            "mode": "Road",
+            "lon": 115.86,
+            "lat": -31.95,
+            "order": 1,
+            "importance": "Medium"
+          },
+          {
+            "corridor": "Perth\u2013Geraldton\u2013Port Hedland coastal supply route",
+            "mode": "Road",
+            "lon": 115.04,
+            "lat": -30.64,
+            "order": 2,
+            "importance": "Medium"
+          },
+          {
+            "corridor": "Perth\u2013Geraldton\u2013Port Hedland coastal supply route",
+            "mode": "Road",
+            "lon": 114.61,
+            "lat": -28.77,
+            "order": 3,
+            "importance": "Medium"
+          },
+          {
+            "corridor": "Perth\u2013Geraldton\u2013Port Hedland coastal supply route",
+            "mode": "Road",
+            "lon": 116.85,
+            "lat": -24.88,
+            "order": 4,
+            "importance": "Medium"
+          },
+          {
+            "corridor": "Perth\u2013Geraldton\u2013Port Hedland coastal supply route",
+            "mode": "Road",
+            "lon": 118.57,
+            "lat": -20.31,
+            "order": 5,
+            "importance": "Medium"
+          },
+          {
+            "corridor": "Sydney\u2013Newcastle coastal freight link",
+            "mode": "Road/Rail",
+            "lon": 151.21,
+            "lat": -33.87,
+            "order": 1,
+            "importance": "High"
+          },
+          {
+            "corridor": "Sydney\u2013Newcastle coastal freight link",
+            "mode": "Road/Rail",
+            "lon": 151.5,
+            "lat": -33.45,
+            "order": 2,
+            "importance": "High"
+          },
+          {
+            "corridor": "Sydney\u2013Newcastle coastal freight link",
+            "mode": "Road/Rail",
+            "lon": 151.78,
+            "lat": -32.92,
+            "order": 3,
+            "importance": "High"
+          },
+          {
+            "corridor": "Brisbane\u2013Toowoomba inland gateway",
+            "mode": "Road",
+            "lon": 153.02,
+            "lat": -27.47,
+            "order": 1,
+            "importance": "High"
+          },
+          {
+            "corridor": "Brisbane\u2013Toowoomba inland gateway",
+            "mode": "Road",
+            "lon": 152.45,
+            "lat": -27.55,
+            "order": 2,
+            "importance": "High"
+          },
+          {
+            "corridor": "Brisbane\u2013Toowoomba inland gateway",
+            "mode": "Road",
+            "lon": 151.95,
+            "lat": -27.56,
+            "order": 3,
+            "importance": "High"
+          }
+        ]
+      },
+      "mark": {
+        "type": "line",
+        "strokeWidth": 2.4,
+        "cursor": "pointer"
+      },
+      "encoding": {
+        "longitude": {
+          "field": "lon",
+          "type": "quantitative"
+        },
+        "latitude": {
+          "field": "lat",
+          "type": "quantitative"
+        },
+        "detail": {
+          "field": "corridor"
+        },
+        "order": {
+          "field": "order",
+          "type": "ordinal"
+        },
+        "color": {
+          "field": "mode",
+          "type": "nominal",
+          "title": "Corridor mode",
+          "scale": {
+            "domain": [
+              "Road/Rail",
+              "Rail",
+              "Road"
+            ],
+            "range": [
+              "#ff7a1a",
+              "#274c77",
+              "#0d7f86"
+            ]
+          }
+        },
+        "strokeDash": {
+          "field": "importance",
+          "type": "nominal",
+          "legend": null,
+          "scale": {
+            "domain": [
+              "High",
+              "Medium"
+            ],
+            "range": [
+              [
+                1,
+                0
+              ],
+              [
+                6,
+                4
+              ]
+            ]
+          }
+        },
+        "opacity": {
+          "value": 0.88
+        }
+      }
+    },
+    {
+      "data": {
+        "values": [
+          {
+            "place": "Melbourne",
+            "type": "Capital / port gateway",
+            "lon": 144.96,
+            "lat": -37.81
+          },
+          {
+            "place": "Sydney",
+            "type": "Capital / port gateway",
+            "lon": 151.21,
+            "lat": -33.87
+          },
+          {
+            "place": "Brisbane",
+            "type": "Capital / port gateway",
+            "lon": 153.02,
+            "lat": -27.47
+          },
+          {
+            "place": "Adelaide",
+            "type": "Capital / corridor hub",
+            "lon": 138.6,
+            "lat": -34.93
+          },
+          {
+            "place": "Perth",
+            "type": "Capital / port gateway",
+            "lon": 115.86,
+            "lat": -31.95
+          },
+          {
+            "place": "Darwin",
+            "type": "Northern gateway",
+            "lon": 130.84,
+            "lat": -12.46
+          },
+          {
+            "place": "Cairns",
+            "type": "Regional gateway",
+            "lon": 145.77,
+            "lat": -16.92
+          },
+          {
+            "place": "Port Hedland",
+            "type": "Bulk export gateway",
+            "lon": 118.57,
+            "lat": -20.31
+          },
+          {
+            "place": "Newcastle",
+            "type": "Bulk export gateway",
+            "lon": 151.78,
+            "lat": -32.92
+          },
+          {
+            "place": "Kalgoorlie",
+            "type": "Rail corridor node",
+            "lon": 121.47,
+            "lat": -30.75
+          },
+          {
+            "place": "Townsville",
+            "type": "North Queensland freight node",
+            "lon": 146.82,
+            "lat": -19.26
+          },
+          {
+            "place": "Mount Isa",
+            "type": "Inland mining and minerals corridor",
+            "lon": 139.49,
+            "lat": -20.73
+          },
+          {
+            "place": "Toowoomba",
+            "type": "Inland freight gateway",
+            "lon": 151.95,
+            "lat": -27.56
+          },
+          {
+            "place": "Port Augusta",
+            "type": "National corridor junction",
+            "lon": 137.77,
+            "lat": -32.49
+          },
+          {
+            "place": "Broken Hill",
+            "type": "Inland mineral and interstate node",
+            "lon": 141.45,
+            "lat": -31.95
+          },
+          {
+            "place": "Geelong",
+            "type": "Port and manufacturing freight node",
+            "lon": 144.36,
+            "lat": -38.15
+          },
+          {
+            "place": "Portland",
+            "type": "Regional bulk port",
+            "lon": 141.61,
+            "lat": -38.35
+          },
+          {
+            "place": "Bunbury",
+            "type": "South-west WA port and regional node",
+            "lon": 115.64,
+            "lat": -33.33
+          },
+          {
+            "place": "Albany",
+            "type": "Regional port gateway",
+            "lon": 117.88,
+            "lat": -35.02
+          },
+          {
+            "place": "Hobart",
+            "type": "Tasmanian southern freight node",
+            "lon": 147.33,
+            "lat": -42.88
+          },
+          {
+            "place": "Launceston",
+            "type": "Tasmanian inland connector",
+            "lon": 147.14,
+            "lat": -41.43
+          },
+          {
+            "place": "Devonport",
+            "type": "Tasmanian sea freight gateway",
+            "lon": 146.35,
+            "lat": -41.18
+          },
+          {
+            "place": "Geraldton",
+            "type": "Mid-west WA port node",
+            "lon": 114.61,
+            "lat": -28.77
+          },
+          {
+            "place": "Katherine",
+            "type": "Northern access connector",
+            "lon": 132.27,
+            "lat": -14.47
+          }
+        ]
+      },
+      "mark": {
+        "type": "circle",
+        "size": 80,
+        "fill": "#15120f",
+        "stroke": "#fffaf2",
+        "strokeWidth": 1.5
+      },
+      "encoding": {
+        "longitude": {
+          "field": "lon",
+          "type": "quantitative"
+        },
+        "latitude": {
+          "field": "lat",
+          "type": "quantitative"
+        }
+      }
+    },
+    {
+      "data": {
+        "values": [
+          {
+            "place": "Melbourne",
+            "lon": 144.96,
+            "lat": -37.81,
+            "dx": 10,
+            "dy": -8
+          },
+          {
+            "place": "Sydney",
+            "lon": 151.21,
+            "lat": -33.87,
+            "dx": 10,
+            "dy": -8
+          },
+          {
+            "place": "Brisbane",
+            "lon": 153.02,
+            "lat": -27.47,
+            "dx": 10,
+            "dy": -8
+          },
+          {
+            "place": "Adelaide",
+            "lon": 138.6,
+            "lat": -34.93,
+            "dx": 10,
+            "dy": -8
+          },
+          {
+            "place": "Perth",
+            "lon": 115.86,
+            "lat": -31.95,
+            "dx": 10,
+            "dy": -8
+          },
+          {
+            "place": "Darwin",
+            "lon": 130.84,
+            "lat": -12.46,
+            "dx": 10,
+            "dy": -8
+          },
+          {
+            "place": "Townsville",
+            "lon": 146.82,
+            "lat": -19.26,
+            "dx": 8,
+            "dy": -7
+          },
+          {
+            "place": "Mount Isa",
+            "lon": 139.49,
+            "lat": -20.73,
+            "dx": 8,
+            "dy": -7
+          },
+          {
+            "place": "Port Augusta",
+            "lon": 137.77,
+            "lat": -32.49,
+            "dx": 8,
+            "dy": -7
+          },
+          {
+            "place": "Geelong",
+            "lon": 144.36,
+            "lat": -38.15,
+            "dx": 8,
+            "dy": 12
+          },
+          {
+            "place": "Hobart",
+            "lon": 147.33,
+            "lat": -42.88,
+            "dx": 8,
+            "dy": 10
+          },
+          {
+            "place": "Devonport",
+            "lon": 146.35,
+            "lat": -41.18,
+            "dx": 8,
+            "dy": -7
+          },
+          {
+            "place": "Geraldton",
+            "lon": 114.61,
+            "lat": -28.77,
+            "dx": 8,
+            "dy": -3
+          }
+        ]
+      },
+      "mark": {
+        "type": "text",
+        "fontSize": 11,
+        "fontWeight": "bold",
+        "fill": "#15120f",
+        "align": "left"
+      },
+      "encoding": {
+        "longitude": {
+          "field": "lon",
+          "type": "quantitative"
+        },
+        "latitude": {
+          "field": "lat",
+          "type": "quantitative"
+        },
+        "text": {
+          "field": "place"
+        },
+        "dx": {
+          "field": "dx"
+        },
+        "dy": {
+          "field": "dy"
+        }
+      }
+    }
+  ],
+  "config": {
+    "view": {
+      "stroke": null
+    },
+    "title": {
+      "font": "Inter, Arial, sans-serif",
+      "fontSize": 19,
+      "subtitleFontSize": 12,
+      "anchor": "start",
+      "color": "#15120f",
+      "subtitleColor": "#6d655d"
+    },
+    "legend": {
+      "orient": "bottom",
+      "labelFontSize": 12,
+      "titleFontSize": 12
+    }
+  }
+}

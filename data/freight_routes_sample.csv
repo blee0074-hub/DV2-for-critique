@@ -1,0 +1,11 @@
+route,mode,from_city,to_city,state_group,importance
+Melbourne-Sydney,Road/Rail,Melbourne,Sydney,VIC-NSW,High
+Sydney-Brisbane,Road/Rail,Sydney,Brisbane,NSW-QLD,High
+Melbourne-Adelaide,Road/Rail,Melbourne,Adelaide,VIC-SA,High
+Adelaide-Perth,Rail,Adelaide,Perth,SA-WA,High
+Adelaide-Darwin,Rail,Adelaide,Darwin,SA-NT,High
+Brisbane-Cairns,Road/Rail,Brisbane,Cairns,QLD,Medium
+Perth-Kalgoorlie,Road/Rail,Perth,Kalgoorlie,WA,Medium
+Hunter Valley-Newcastle,Rail,Hunter Valley,Newcastle,NSW,High
+Pilbara-Port Hedland,Rail,Pilbara,Port Hedland,WA,High
+Toowoomba-Brisbane,Road/Rail,Toowoomba,Brisbane,QLD,Medium

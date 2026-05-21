@@ -1,0 +1,5 @@
+mode,freight_task_billion_tkm,description
+Road,253,Flexible door-to-door freight movement
+Rail,447,Heavy long-distance bulk and container freight
+Coastal shipping,110,Sea freight between Australian ports
+Air,0.3,Fast but very small freight task by weight-distance

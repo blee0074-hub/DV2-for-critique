@@ -1,0 +1,50 @@
+{
+  "$schema": "https://vega.github.io/schema/vega-lite/v5.json",
+  "title": {
+    "text": "The freight chain behind everyday goods",
+    "subtitle": "A simplified journey from global trade to consumers"
+  },
+  "width": 820,
+  "height": 180,
+  "data": {
+    "values": [
+      { "stage": "Port", "x": 1, "y": 1, "description": "Imports, exports and bulk cargo enter the system" },
+      { "stage": "Rail / Road Corridor", "x": 2, "y": 1, "description": "Long-distance freight moves between regions" },
+      { "stage": "Intermodal Terminal", "x": 3, "y": 1, "description": "Freight transfers between rail, road and storage" },
+      { "stage": "Warehouse", "x": 4, "y": 1, "description": "Goods are sorted, stored and distributed" },
+      { "stage": "Store / Customer", "x": 5, "y": 1, "description": "Goods arrive at shelves, worksites and homes" }
+    ]
+  },
+  "layer": [
+    {
+      "mark": { "type": "rule", "strokeWidth": 3 },
+      "encoding": {
+        "x": { "field": "x", "type": "quantitative", "axis": null },
+        "x2": { "datum": 5 },
+        "y": { "field": "y", "type": "quantitative", "axis": null }
+      }
+    },
+    {
+      "mark": { "type": "circle", "size": 1600, "stroke": "#111111", "strokeWidth": 2 },
+      "encoding": {
+        "x": { "field": "x", "type": "quantitative", "axis": null },
+        "y": { "field": "y", "type": "quantitative", "axis": null },
+        "tooltip": [
+          { "field": "stage", "title": "Stage" },
+          { "field": "description", "title": "Role" }
+        ]
+      }
+    },
+    {
+      "mark": { "type": "text", "fontSize": 13, "fontWeight": "bold", "dy": 44 },
+      "encoding": {
+        "x": { "field": "x", "type": "quantitative", "axis": null },
+        "y": { "field": "y", "type": "quantitative", "axis": null },
+        "text": { "field": "stage" }
+      }
+    }
+  ],
+  "config": {
+    "view": { "stroke": null }
+  }
+}

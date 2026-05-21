@@ -1,0 +1,81 @@
+{
+  "$schema": "https://vega.github.io/schema/vega-lite/v5.json",
+  "title": {
+    "text": "More freight means more pressure on the system",
+    "subtitle": "Illustrative growth from 2020 baseline to 2050 projection"
+  },
+  "width": 420,
+  "height": 340,
+  "data": {
+    "values": [
+      {
+        "component": "Freight task",
+        "period": "2020 baseline",
+        "value": 765
+      },
+      {
+        "component": "Freight task",
+        "period": "2050 projection",
+        "value": 964
+      }
+    ]
+  },
+  "mark": {
+    "type": "bar",
+    "cornerRadiusEnd": 5,
+    "cursor": "pointer"
+  },
+  "encoding": {
+    "x": {
+      "field": "period",
+      "type": "nominal",
+      "title": null
+    },
+    "y": {
+      "field": "value",
+      "type": "quantitative",
+      "title": "Billion tonne-kilometres"
+    },
+    "color": {
+      "field": "period",
+      "type": "nominal",
+      "legend": null,
+      "scale": {
+        "range": [
+          "#666666",
+          "#ff7a1a"
+        ]
+      }
+    },
+    "tooltip": [
+      {
+        "field": "period",
+        "title": "Period"
+      },
+      {
+        "field": "value",
+        "title": "Billion tonne-km"
+      }
+    ],
+    "opacity": {
+      "condition": {
+        "param": "futurePressureHover",
+        "value": 1
+      },
+      "value": 0.42
+    }
+  },
+  "params": [
+    {
+      "name": "futurePressureHover",
+      "select": {
+        "type": "point",
+        "fields": [
+          "period"
+        ],
+        "on": "pointerover",
+        "clear": "pointerout"
+      }
+    }
+  ]
+}

@@ -1,0 +1,51 @@
+{
+  "$schema": "https://vega.github.io/schema/vega-lite/v5.json",
+  "title": {
+    "text": "How freight mode roles have changed over time",
+    "subtitle": "Starter time series for visual structure; replace with full BITRE table later"
+  },
+  "width": 900,
+  "height": 380,
+  "data": {
+    "values": [
+      { "year": 1980, "mode": "Road", "value": 55 },
+      { "year": 1990, "mode": "Road", "value": 90 },
+      { "year": 2000, "mode": "Road", "value": 140 },
+      { "year": 2010, "mode": "Road", "value": 205 },
+      { "year": 2020, "mode": "Road", "value": 235 },
+      { "year": 2025, "mode": "Road", "value": 253 },
+
+      { "year": 1980, "mode": "Rail", "value": 120 },
+      { "year": 1990, "mode": "Rail", "value": 165 },
+      { "year": 2000, "mode": "Rail", "value": 245 },
+      { "year": 2010, "mode": "Rail", "value": 365 },
+      { "year": 2020, "mode": "Rail", "value": 420 },
+      { "year": 2025, "mode": "Rail", "value": 447 },
+
+      { "year": 1980, "mode": "Coastal shipping", "value": 80 },
+      { "year": 1990, "mode": "Coastal shipping", "value": 88 },
+      { "year": 2000, "mode": "Coastal shipping", "value": 95 },
+      { "year": 2010, "mode": "Coastal shipping", "value": 105 },
+      { "year": 2020, "mode": "Coastal shipping", "value": 108 },
+      { "year": 2025, "mode": "Coastal shipping", "value": 110 }
+    ]
+  },
+  "mark": { "type": "line", "point": true, "strokeWidth": 3 },
+  "encoding": {
+    "x": { "field": "year", "type": "ordinal", "title": "Year" },
+    "y": { "field": "value", "type": "quantitative", "title": "Billion tonne-kilometres" },
+    "color": {
+      "field": "mode",
+      "type": "nominal",
+      "scale": {
+        "domain": ["Road", "Rail", "Coastal shipping"],
+        "range": ["#ff7a1a", "#274c77", "#087e8b"]
+      }
+    },
+    "tooltip": [
+      { "field": "year", "title": "Year" },
+      { "field": "mode", "title": "Mode" },
+      { "field": "value", "title": "Billion tonne-km" }
+    ]
+  }
+}

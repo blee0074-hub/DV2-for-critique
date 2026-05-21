@@ -1,0 +1,88 @@
+{
+  "$schema": "https://vega.github.io/schema/vega-lite/v5.json",
+  "title": {
+    "text": "Australia\u2019s freight task is expected to keep growing",
+    "subtitle": "Projected national freight task, billion tonne-kilometres"
+  },
+  "width": 420,
+  "height": 340,
+  "data": {
+    "values": [
+      {
+        "year": 2020,
+        "freight_task_billion_tkm": 765,
+        "type": "Baseline"
+      },
+      {
+        "year": 2050,
+        "freight_task_billion_tkm": 964,
+        "type": "Projected"
+      }
+    ]
+  },
+  "layer": [
+    {
+      "mark": {
+        "type": "line",
+        "strokeWidth": 4,
+        "point": true,
+        "cursor": "pointer"
+      },
+      "encoding": {
+        "x": {
+          "field": "year",
+          "type": "ordinal",
+          "title": "Year"
+        },
+        "y": {
+          "field": "freight_task_billion_tkm",
+          "type": "quantitative",
+          "title": "Billion tonne-kilometres",
+          "scale": {
+            "zero": false
+          }
+        },
+        "tooltip": [
+          {
+            "field": "year",
+            "title": "Year"
+          },
+          {
+            "field": "freight_task_billion_tkm",
+            "title": "Billion tonne-km"
+          },
+          {
+            "field": "type",
+            "title": "Type"
+          }
+        ],
+        "opacity": {
+          "value": 0.92
+        }
+      }
+    },
+    {
+      "mark": {
+        "type": "text",
+        "align": "left",
+        "dx": 12,
+        "dy": -8,
+        "fontSize": 13,
+        "fontWeight": "bold"
+      },
+      "encoding": {
+        "x": {
+          "field": "year",
+          "type": "ordinal"
+        },
+        "y": {
+          "field": "freight_task_billion_tkm",
+          "type": "quantitative"
+        },
+        "text": {
+          "field": "type"
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,104 @@
+{
+  "$schema": "https://vega.github.io/schema/vega-lite/v5.json",
+  "title": {
+    "text": "Major Australian container ports",
+    "subtitle": "Starter values in million TEUs"
+  },
+  "width": 420,
+  "height": 360,
+  "data": {
+    "values": [
+      {
+        "port": "Melbourne",
+        "state": "VIC",
+        "teu_million": 3.3
+      },
+      {
+        "port": "Sydney / Port Botany",
+        "state": "NSW",
+        "teu_million": 2.8
+      },
+      {
+        "port": "Brisbane",
+        "state": "QLD",
+        "teu_million": 1.6
+      },
+      {
+        "port": "Fremantle",
+        "state": "WA",
+        "teu_million": 0.85
+      },
+      {
+        "port": "Adelaide",
+        "state": "SA",
+        "teu_million": 0.55
+      }
+    ]
+  },
+  "mark": {
+    "type": "bar",
+    "cornerRadiusEnd": 4,
+    "cursor": "pointer"
+  },
+  "encoding": {
+    "x": {
+      "field": "teu_million",
+      "type": "quantitative",
+      "title": "Million TEUs"
+    },
+    "y": {
+      "field": "port",
+      "type": "nominal",
+      "sort": "-x",
+      "title": null
+    },
+    "color": {
+      "field": "state",
+      "type": "nominal",
+      "title": "State",
+      "scale": {
+        "range": [
+          "#111111",
+          "#3a3a3a",
+          "#666666",
+          "#8a8a8a",
+          "#b0b0b0"
+        ]
+      }
+    },
+    "tooltip": [
+      {
+        "field": "port",
+        "title": "Port"
+      },
+      {
+        "field": "state",
+        "title": "State"
+      },
+      {
+        "field": "teu_million",
+        "title": "Million TEUs"
+      }
+    ],
+    "opacity": {
+      "condition": {
+        "param": "portRankHover",
+        "value": 1
+      },
+      "value": 0.42
+    }
+  },
+  "params": [
+    {
+      "name": "portRankHover",
+      "select": {
+        "type": "point",
+        "fields": [
+          "port"
+        ],
+        "on": "pointerover",
+        "clear": "pointerout"
+      }
+    }
+  ]
+}

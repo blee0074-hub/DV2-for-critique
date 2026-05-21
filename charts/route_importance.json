@@ -1,0 +1,111 @@
+{
+  "$schema": "https://vega.github.io/schema/vega-lite/v5.json",
+  "title": {
+    "text": "Major freight corridors by strategic role",
+    "subtitle": "Starter classification for story structure"
+  },
+  "width": 420,
+  "height": 330,
+  "data": {
+    "values": [
+      {
+        "corridor": "Melbourne\u2013Sydney",
+        "role": "Consumer freight",
+        "importance": 5
+      },
+      {
+        "corridor": "Sydney\u2013Brisbane",
+        "role": "Consumer freight",
+        "importance": 5
+      },
+      {
+        "corridor": "Melbourne\u2013Adelaide",
+        "role": "Interstate link",
+        "importance": 4
+      },
+      {
+        "corridor": "Adelaide\u2013Perth",
+        "role": "Long-distance rail",
+        "importance": 5
+      },
+      {
+        "corridor": "Adelaide\u2013Darwin",
+        "role": "National spine",
+        "importance": 4
+      },
+      {
+        "corridor": "Pilbara",
+        "role": "Bulk export",
+        "importance": 5
+      },
+      {
+        "corridor": "Hunter Valley",
+        "role": "Bulk export",
+        "importance": 5
+      },
+      {
+        "corridor": "Brisbane\u2013Cairns",
+        "role": "Regional supply",
+        "importance": 3
+      }
+    ]
+  },
+  "mark": {
+    "type": "rect",
+    "cursor": "pointer"
+  },
+  "encoding": {
+    "x": {
+      "field": "role",
+      "type": "nominal",
+      "title": null
+    },
+    "y": {
+      "field": "corridor",
+      "type": "nominal",
+      "title": null
+    },
+    "color": {
+      "field": "importance",
+      "type": "quantitative",
+      "title": "Importance",
+      "scale": {
+        "scheme": "oranges"
+      }
+    },
+    "tooltip": [
+      {
+        "field": "corridor",
+        "title": "Corridor"
+      },
+      {
+        "field": "role",
+        "title": "Role"
+      },
+      {
+        "field": "importance",
+        "title": "Importance score"
+      }
+    ],
+    "opacity": {
+      "condition": {
+        "param": "routeRoleHover",
+        "value": 1
+      },
+      "value": 0.42
+    }
+  },
+  "params": [
+    {
+      "name": "routeRoleHover",
+      "select": {
+        "type": "point",
+        "fields": [
+          "corridor"
+        ],
+        "on": "pointerover",
+        "clear": "pointerout"
+      }
+    }
+  ]
+}

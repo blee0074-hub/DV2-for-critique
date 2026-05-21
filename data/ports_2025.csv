@@ -1,0 +1,10 @@
+port,state,latitude,longitude,port_type,teu_million,role
+Melbourne,VIC,-37.8333,144.9167,Container,3.3,Australia's largest container port and major consumer freight gateway
+Sydney / Port Botany,NSW,-33.9667,151.2167,Container,2.8,Major east-coast container gateway serving NSW
+Brisbane,QLD,-27.3833,153.1667,Container,1.6,Major container and trade gateway for Queensland
+Fremantle,WA,-32.05,115.7333,Container,0.85,Western Australia's major container gateway
+Adelaide,SA,-34.7833,138.5,Container,0.55,South Australia's main container gateway
+Darwin,NT,-12.4667,130.85,Strategic,-1,Northern gateway connected to the Adelaide-Darwin corridor
+Port Hedland,WA,-20.3167,118.5667,Bulk,-1,Major bulk export port linked to Pilbara mining freight
+Newcastle,NSW,-32.9167,151.7833,Bulk,-1,Major bulk export port linked to Hunter freight networks
+Gladstone,QLD,-23.8333,151.25,Bulk,-1,Major Queensland bulk and industrial port

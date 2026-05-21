@@ -1,0 +1,300 @@
+{
+  "$schema": "https://vega.github.io/schema/vega-lite/v5.json",
+  "title": {
+    "text": "Ports connect domestic freight to global trade",
+    "subtitle": "Major container and bulk gateways"
+  },
+  "width": 560,
+  "height": 390,
+  "background": null,
+  "projection": {
+    "type": "mercator",
+    "center": [
+      134,
+      -26
+    ],
+    "scale": 455
+  },
+  "layer": [
+    {
+      "data": {
+        "url": "https://cdn.jsdelivr.net/npm/vega-datasets@2/data/world-110m.json",
+        "format": {
+          "type": "topojson",
+          "feature": "countries"
+        }
+      },
+      "transform": [
+        {
+          "filter": "datum.id == 36"
+        }
+      ],
+      "mark": {
+        "type": "geoshape",
+        "fill": "#f1e7d8",
+        "stroke": "#8a8178",
+        "strokeWidth": 1.1
+      }
+    },
+    {
+      "data": {
+        "values": [
+          {
+            "port": "Melbourne",
+            "state": "VIC",
+            "lon": 144.9167,
+            "lat": -37.8333,
+            "type": "Container",
+            "activity": 3.3
+          },
+          {
+            "port": "Sydney / Port Botany",
+            "state": "NSW",
+            "lon": 151.2167,
+            "lat": -33.9667,
+            "type": "Container",
+            "activity": 2.8
+          },
+          {
+            "port": "Brisbane",
+            "state": "QLD",
+            "lon": 153.1667,
+            "lat": -27.3833,
+            "type": "Container",
+            "activity": 1.6
+          },
+          {
+            "port": "Fremantle",
+            "state": "WA",
+            "lon": 115.7333,
+            "lat": -32.05,
+            "type": "Container",
+            "activity": 0.85
+          },
+          {
+            "port": "Adelaide",
+            "state": "SA",
+            "lon": 138.5,
+            "lat": -34.7833,
+            "type": "Container",
+            "activity": 0.55
+          },
+          {
+            "port": "Port Hedland",
+            "state": "WA",
+            "lon": 118.5667,
+            "lat": -20.3167,
+            "type": "Bulk",
+            "activity": 2.4
+          },
+          {
+            "port": "Newcastle",
+            "state": "NSW",
+            "lon": 151.7833,
+            "lat": -32.9167,
+            "type": "Bulk",
+            "activity": 1.9
+          },
+          {
+            "port": "Gladstone",
+            "state": "QLD",
+            "lon": 151.25,
+            "lat": -23.8333,
+            "type": "Bulk",
+            "activity": 1.6
+          }
+        ]
+      },
+      "mark": {
+        "type": "circle",
+        "opacity": 0.86,
+        "stroke": "#fffaf2",
+        "strokeWidth": 1.5,
+        "cursor": "pointer"
+      },
+      "encoding": {
+        "longitude": {
+          "field": "lon",
+          "type": "quantitative"
+        },
+        "latitude": {
+          "field": "lat",
+          "type": "quantitative"
+        },
+        "size": {
+          "field": "activity",
+          "type": "quantitative",
+          "title": "Relative activity",
+          "scale": {
+            "range": [
+              65,
+              1050
+            ]
+          },
+          "legend": {
+            "orient": "bottom",
+            "direction": "horizontal",
+            "columns": 6,
+            "symbolLimit": 6,
+            "titleFontSize": 11,
+            "labelFontSize": 10
+          }
+        },
+        "color": {
+          "field": "type",
+          "type": "nominal",
+          "title": "Port type",
+          "scale": {
+            "domain": [
+              "Container",
+              "Bulk"
+            ],
+            "range": [
+              "#0d7f86",
+              "#ff7a1a"
+            ]
+          },
+          "legend": {
+            "orient": "bottom",
+            "direction": "horizontal",
+            "titleFontSize": 11,
+            "labelFontSize": 10
+          }
+        },
+        "tooltip": [
+          {
+            "field": "port",
+            "type": "nominal",
+            "title": "Port"
+          },
+          {
+            "field": "state",
+            "type": "nominal",
+            "title": "State"
+          },
+          {
+            "field": "type",
+            "type": "nominal",
+            "title": "Type"
+          },
+          {
+            "field": "activity",
+            "type": "quantitative",
+            "title": "Relative activity"
+          }
+        ],
+        "opacity": {
+          "value": 0.86
+        }
+      }
+    },
+    {
+      "data": {
+        "values": [
+          {
+            "port": "Melbourne",
+            "lon": 144.9167,
+            "lat": -37.8333,
+            "dx": 8,
+            "dy": 12
+          },
+          {
+            "port": "Sydney",
+            "lon": 151.2167,
+            "lat": -33.9667,
+            "dx": 8,
+            "dy": 12
+          },
+          {
+            "port": "Brisbane",
+            "lon": 153.1667,
+            "lat": -27.3833,
+            "dx": 8,
+            "dy": 0
+          },
+          {
+            "port": "Fremantle",
+            "lon": 115.7333,
+            "lat": -32.05,
+            "dx": 8,
+            "dy": 0
+          },
+          {
+            "port": "Adelaide",
+            "lon": 138.5,
+            "lat": -34.7833,
+            "dx": 8,
+            "dy": 0
+          },
+          {
+            "port": "Port Hedland",
+            "lon": 118.5667,
+            "lat": -20.3167,
+            "dx": 8,
+            "dy": 0
+          },
+          {
+            "port": "Newcastle",
+            "lon": 151.7833,
+            "lat": -32.9167,
+            "dx": 8,
+            "dy": -8
+          },
+          {
+            "port": "Gladstone",
+            "lon": 151.25,
+            "lat": -23.8333,
+            "dx": 8,
+            "dy": 0
+          }
+        ]
+      },
+      "mark": {
+        "type": "text",
+        "fontSize": 9.5,
+        "fontWeight": "bold",
+        "fill": "#15120f",
+        "align": "left"
+      },
+      "encoding": {
+        "longitude": {
+          "field": "lon",
+          "type": "quantitative"
+        },
+        "latitude": {
+          "field": "lat",
+          "type": "quantitative"
+        },
+        "text": {
+          "field": "port",
+          "type": "nominal"
+        },
+        "dx": {
+          "field": "dx"
+        },
+        "dy": {
+          "field": "dy"
+        }
+      }
+    }
+  ],
+  "config": {
+    "view": {
+      "stroke": null
+    },
+    "title": {
+      "font": "Inter, Arial, sans-serif",
+      "fontSize": 18,
+      "subtitleFontSize": 12,
+      "anchor": "start",
+      "color": "#15120f",
+      "subtitleColor": "#6d655d"
+    },
+    "legend": {
+      "orient": "bottom",
+      "labelFontSize": 10,
+      "titleFontSize": 11,
+      "symbolStrokeWidth": 1
+    }
+  }
+}

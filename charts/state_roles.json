@@ -1,0 +1,182 @@
+{
+  "$schema": "https://vega.github.io/schema/vega-lite/v5.json",
+  "title": {
+    "text": "Different states play different freight roles",
+    "subtitle": "Starter comparative role scores"
+  },
+  "data": {
+    "values": [
+      {
+        "state": "NSW",
+        "metric": "Road corridor",
+        "score": 5
+      },
+      {
+        "state": "NSW",
+        "metric": "Port gateway",
+        "score": 4
+      },
+      {
+        "state": "NSW",
+        "metric": "Bulk export",
+        "score": 4
+      },
+      {
+        "state": "VIC",
+        "metric": "Road corridor",
+        "score": 5
+      },
+      {
+        "state": "VIC",
+        "metric": "Port gateway",
+        "score": 5
+      },
+      {
+        "state": "VIC",
+        "metric": "Bulk export",
+        "score": 2
+      },
+      {
+        "state": "QLD",
+        "metric": "Road corridor",
+        "score": 4
+      },
+      {
+        "state": "QLD",
+        "metric": "Port gateway",
+        "score": 4
+      },
+      {
+        "state": "QLD",
+        "metric": "Bulk export",
+        "score": 5
+      },
+      {
+        "state": "WA",
+        "metric": "Road corridor",
+        "score": 3
+      },
+      {
+        "state": "WA",
+        "metric": "Port gateway",
+        "score": 4
+      },
+      {
+        "state": "WA",
+        "metric": "Bulk export",
+        "score": 5
+      },
+      {
+        "state": "SA/NT",
+        "metric": "Road corridor",
+        "score": 3
+      },
+      {
+        "state": "SA/NT",
+        "metric": "Port gateway",
+        "score": 3
+      },
+      {
+        "state": "SA/NT",
+        "metric": "Bulk export",
+        "score": 3
+      }
+    ]
+  },
+  "params": [
+    {
+      "name": "hoverRole",
+      "select": {
+        "type": "point",
+        "fields": [
+          "state",
+          "metric"
+        ],
+        "on": "mouseover",
+        "clear": "mouseout"
+      }
+    },
+    {
+      "name": "stateRoleHover",
+      "select": {
+        "type": "point",
+        "fields": [
+          "state"
+        ],
+        "on": "pointerover",
+        "clear": "pointerout"
+      }
+    }
+  ],
+  "mark": {
+    "type": "bar",
+    "cornerRadiusTopLeft": 5,
+    "cornerRadiusTopRight": 5,
+    "cursor": "pointer"
+  },
+  "encoding": {
+    "x": {
+      "field": "state",
+      "type": "nominal",
+      "title": null,
+      "axis": {
+        "labelAngle": 0
+      }
+    },
+    "xOffset": {
+      "field": "metric"
+    },
+    "y": {
+      "field": "score",
+      "type": "quantitative",
+      "title": "Role score",
+      "scale": {
+        "domain": [
+          0,
+          5.5
+        ]
+      }
+    },
+    "color": {
+      "field": "metric",
+      "type": "nominal",
+      "title": "Freight role",
+      "scale": {
+        "domain": [
+          "Road corridor",
+          "Port gateway",
+          "Bulk export"
+        ],
+        "range": [
+          "#ff7a1a",
+          "#0d7f86",
+          "#214e80"
+        ]
+      }
+    },
+    "opacity": {
+      "condition": {
+        "param": "stateRoleHover",
+        "value": 1
+      },
+      "value": 0.42
+    },
+    "tooltip": [
+      {
+        "field": "state",
+        "type": "nominal",
+        "title": "State"
+      },
+      {
+        "field": "metric",
+        "type": "nominal",
+        "title": "Role"
+      },
+      {
+        "field": "score",
+        "type": "quantitative",
+        "title": "Score"
+      }
+    ]
+  }
+}

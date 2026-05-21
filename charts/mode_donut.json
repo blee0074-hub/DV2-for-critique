@@ -1,0 +1,90 @@
+{
+  "$schema": "https://vega.github.io/schema/vega-lite/v5.json",
+  "title": {
+    "text": "Mode share of starter freight task",
+    "subtitle": "Share based on current starter dataset"
+  },
+  "width": 360,
+  "height": 330,
+  "data": {
+    "values": [
+      {
+        "mode": "Road",
+        "freight_task_billion_tkm": 253
+      },
+      {
+        "mode": "Rail",
+        "freight_task_billion_tkm": 447
+      },
+      {
+        "mode": "Coastal shipping",
+        "freight_task_billion_tkm": 110
+      },
+      {
+        "mode": "Air",
+        "freight_task_billion_tkm": 0.3
+      }
+    ]
+  },
+  "mark": {
+    "type": "arc",
+    "innerRadius": 70,
+    "outerRadius": 130,
+    "cursor": "pointer"
+  },
+  "encoding": {
+    "theta": {
+      "field": "freight_task_billion_tkm",
+      "type": "quantitative"
+    },
+    "color": {
+      "field": "mode",
+      "type": "nominal",
+      "title": "Mode",
+      "scale": {
+        "domain": [
+          "Road",
+          "Rail",
+          "Coastal shipping",
+          "Air"
+        ],
+        "range": [
+          "#ff7a1a",
+          "#274c77",
+          "#087e8b",
+          "#777777"
+        ]
+      }
+    },
+    "tooltip": [
+      {
+        "field": "mode",
+        "title": "Mode"
+      },
+      {
+        "field": "freight_task_billion_tkm",
+        "title": "Billion tonne-km"
+      }
+    ],
+    "opacity": {
+      "condition": {
+        "param": "modeHover",
+        "value": 1
+      },
+      "value": 0.42
+    }
+  },
+  "params": [
+    {
+      "name": "modeHover",
+      "select": {
+        "type": "point",
+        "fields": [
+          "mode"
+        ],
+        "on": "pointerover",
+        "clear": "pointerout"
+      }
+    }
+  ]
+}
